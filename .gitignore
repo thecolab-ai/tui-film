@@ -1,0 +1,9 @@
+.venv/
+assets/
+build/
+render/
+title/
+out/
+tmp/
+__pycache__/
+audio/mix.wav
