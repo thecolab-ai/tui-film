@@ -1,10 +1,8 @@
 # Christmas at Whangamatā, seen by a tūī
 
-[![Moving preview: flying through pōhutukawa, along the beach and out to sea. Click to watch the film.](docs/preview.webp)](https://pub-1294692ea9e24927b7d60709921d0e95.r2.dev/tui-film/tui.mp4)
+https://github.com/user-attachments/assets/7aeeeabc-cd29-4348-b688-fbdaec5667d9
 
-**▶ Watch the film:** [full quality, 1080p (235 MB)](https://pub-1294692ea9e24927b7d60709921d0e95.r2.dev/tui-film/tui.mp4) · [lighter copy for phones (23 MB)](https://pub-1294692ea9e24927b7d60709921d0e95.r2.dev/tui-film/tui-chat.mp4)
-
-It's on GitHub too: the lighter copy is in this repo as [film/tui.mp4](film/tui.mp4), and the full-quality file is on the [release page](https://github.com/thecolab-ai/tui-film/releases/tag/v1.0).
+**▶ Watch it properly:** [full quality, 1080p (235 MB)](https://pub-1294692ea9e24927b7d60709921d0e95.r2.dev/tui-film/tui.mp4) · [lighter copy for phones (23 MB)](https://pub-1294692ea9e24927b7d60709921d0e95.r2.dev/tui-film/tui-chat.mp4) · [downloads](https://github.com/thecolab-ai/tui-film/releases/tag/v1.0)
 
 73 seconds, with sound. It has fast flying, and fireworks at the end.
 
@@ -64,7 +62,7 @@ For the real thing, clear `render/` and `title/`, then run `./build.sh title ren
 | `shots/` | The scenes Blender renders, and small test scenes |
 | `audio/` | The whole soundtrack |
 | `tools/` | Map downloads, and the checks for flicker, flashing, motion and sound |
-| `film/`, `docs/` | The lighter copy of the film, the storyboard and the preview |
+| `docs/` | The storyboard |
 | `brand/` | TheColab.ai logo |
 | `build.sh` | Runs it all in order |
 
