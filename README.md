@@ -54,6 +54,15 @@ SCALE=25 SPP=8 ./build.sh title render finish    # a small, noisy version to try
 
 For the real thing, clear `render/` and `title/`, then run `./build.sh title render finish`. At 1080p that was about 9 seconds a frame on one RTX 3090, so four to five hours. If it stops, run it again: finished frames are kept.
 
+**How far this has been checked.** On 24 December 2026 we ran it from a clean copy of this repo:
+
+- The flight, the birds and the soundtrack came out the same as the film's.
+- Nine test frames, at least one from each shot, matched the film's. One night frame was about 13% darker, which looks like the lamp bug above.
+- The title was rendered again at quarter size, and the finishing was run on the film's own frames.
+- The full render has not been repeated from start to end.
+
+On a small version `tools/flash.py` can print FAIL. The softening is tuned for 1080p, where the film passes.
+
 ## Where things are
 
 | Folder | What's in it |
